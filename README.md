@@ -40,7 +40,3 @@ Tienda y panel de gestión para pedidos, ventas presenciales e inventario. Integ
 ### Alcorta Descartables · Ventas e inventario
 
 Sistema de registro de ventas y control de inventario con alertas de stock crítico y cálculo de márgenes por venta. **Tecnologías:** React, Django y API REST. [Repositorio público](https://github.com/tomiiyanardi/AlcortaDescartables)
-
-## Cómo trabajo
-
-Uso ChatGPT y Codex para desglosar requisitos, explorar alternativas, diagnosticar errores y preparar casos de prueba. En Curva Uno, por ejemplo, trabajé sobre los avisos de seña pendiente y confirmada y la regla de cálculo del saldo con descuentos. El flujo se verificó con pruebas locales y un proveedor de correo simulado.
