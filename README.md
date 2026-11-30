@@ -14,6 +14,8 @@ Sistema de reservas para un centro de simracing. Implementé el bloqueo temporal
 
 **Tecnologías:** Java, Spring Boot, React y PostgreSQL.
 
+[Ver el repositorio del backend](https://github.com/tomiiyanardi/curvaunoproyect)
+
 ### MotoParts Platform · Full Stack Developer
 
 **Octubre de 2026 – Actualidad · Proyecto colaborativo en desarrollo**
